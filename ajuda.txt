@@ -1,0 +1,22 @@
+ARQUIVO DE AJUDA — MUNDO PET
+
+1. OBJETIVO
+O Mundo Pet é uma página demonstrativa de comércio eletrônico de produtos e serviços para cães e gatos.
+
+2. COMO NAVEGAR
+No cabeçalho, o menu apresenta links para Acessórios, Rações, Higiene e limpeza, Serviços e Contato. Ao selecionar um link, o navegador leva o visitante à seção correspondente da página.
+
+3. CATEGORIAS DE PRODUTOS
+- Acessórios: roupa confortável para cães e brinquedo de corda.
+- Rações não perecíveis: ração seca para cães adultos e ração seca para gatos adultos.
+- Higiene e limpeza: tapete higiênico e lenços umedecidos para pets.
+Cada item apresenta imagem, descrição e preço ilustrativo.
+
+4. SERVIÇOS
+A página apresenta banho e tosa sem tele-busca e banho e tosa com tele-busca. A descrição informa o que está incluído, o valor inicial e a disponibilidade do transporte.
+
+5. CONTATO E RODAPÉ
+O rodapé apresenta endereço, telefone, e-mail, horário de atendimento, links internos, autoria e informação de direitos autorais. Os dados comerciais são fictícios e usados apenas para fins acadêmicos.
+
+6. REQUISITOS TÉCNICOS
+A Fase 1 utiliza HTML para estruturar o conteúdo. Não foram utilizados CSS, Bootstrap ou JavaScript. As imagens são carregadas de endereços externos, portanto é necessária conexão com a internet.
