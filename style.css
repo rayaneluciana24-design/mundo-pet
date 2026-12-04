@@ -1,0 +1,33 @@
+/* Estilos principais do Mundo Pet */
+:root { --pet-green:#287b65; --pet-dark:#174d42; --pet-cream:#f6f8f3; --pet-orange:#f0a45b; }
+* { scroll-behavior:smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color:#303b37; }
+.navbar, .footer { background:var(--pet-dark); }
+.navbar-brand { font-size:1.45rem; letter-spacing:.3px; }
+.nav-link { color:#fff !important; }
+.nav-link:hover, .footer a:hover { color:#ffd49d !important; }
+.hero-img { height:430px; object-fit:cover; filter:brightness(.72); }
+.carousel-caption { bottom:22%; text-shadow:0 2px 8px #222; }
+.carousel-caption h1,.carousel-caption h2 { font-size:clamp(2rem,5vw,3.4rem); font-weight:700; }
+.carousel-caption p { font-size:1.1rem; }
+.welcome h2,.section-heading h2 { color:var(--pet-dark); font-weight:700; }
+.welcome p:not(.eyebrow) { max-width:650px; }
+.eyebrow { color:var(--pet-green); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
+.btn-pet { background:var(--pet-green); color:white; border:0; padding:.7rem 1.5rem; border-radius:30px; }
+.btn-pet:hover { background:var(--pet-dark); color:white; }
+.section-soft { background:var(--pet-cream); }
+.product-card { border:0; border-radius:16px; overflow:hidden; box-shadow:0 5px 18px rgba(0,0,0,.07); }
+.product-card img { height:210px; object-fit:cover; }
+.product-card .card-body { padding:1.4rem; }
+.price { color:var(--pet-green); font-weight:700; margin-bottom:0; }
+.service-box { text-align:center; padding:2rem; border:1px solid #e4ebe6; border-radius:18px; box-shadow:0 5px 18px rgba(0,0,0,.05); }
+.service-icon { font-size:2.5rem; margin-bottom:.7rem; }
+.service-box h3 { color:var(--pet-dark); }
+.booking-form { max-width:900px; background:white; padding:clamp(1.2rem,4vw,2.5rem); border-radius:18px; box-shadow:0 5px 22px rgba(0,0,0,.07); }
+.form-title { color:var(--pet-dark); font-weight:700; }
+.booking-form hr { margin:1.8rem 0; color:#b8c9c0; }
+.footer { color:white; }
+.footer a { color:#fff; }
+.form-control:focus,.form-select:focus,.form-check-input:focus { border-color:var(--pet-green); box-shadow:0 0 0 .2rem rgba(40,123,101,.18); }
+@media(max-width:767px) { .hero-img { height:300px; } .carousel-caption { bottom:12%; } .carousel-caption p { font-size:.9rem; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; } }

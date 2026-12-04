@@ -1,113 +1,163 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mundo Pet | Produtos e serviços para seu melhor amigo</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mundo Pet: banho, tosa, produtos e cuidado para seu melhor amigo.">
+  <title>Mundo Pet | Cuidado e carinho</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header id="inicio">
-        <h1>Mundo Pet</h1>
-        <p>Tudo para cuidar de quem faz parte da família.</p>
-        <p><strong>Petshop online</strong> | Produtos e serviços para cães e gatos</p>
-        <nav aria-label="Navegação principal">
-            <a href="#acessorios">Acessórios</a> |
-            <a href="#racoes">Rações</a> |
-            <a href="#higiene">Higiene e limpeza</a> |
-            <a href="#servicos">Serviços</a> |
-            <a href="#contato">Contato</a>
-        </nav>
-        <hr>
-    </header>
+  <!-- Cabeçalho e navegação principal -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio" aria-label="Mundo Pet - página inicial">🐾 Mundo Pet</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Abrir ou fechar menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link" href="#agendamento">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-    <main>
-        <section id="apresentacao">
-            <h2>Bem-vindo ao Mundo Pet!</h2>
-            <p>O Mundo Pet é uma loja virtual fictícia criada para apresentar produtos e serviços que ajudam
-            tutores a cuidar do bem-estar, da alimentação e da higiene de seus animais de estimação.</p>
-            <p>Navegue pelas categorias e conheça nossas opções.</p>
-        </section>
+  <main>
+    <!-- Apresentação com carrossel Bootstrap -->
+    <section id="inicio" class="container py-4">
+      <div id="petCarousel" class="carousel slide rounded-4 overflow-hidden shadow" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1400&q=80"
+              class="d-block w-100 hero-img" alt="Cachorro deitado olhando para a câmera">
+            <div class="carousel-caption"><h1>Carinho em cada cuidado</h1><p>Seu pet merece atenção especial todos os dias.</p></div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1400&q=80"
+              class="d-block w-100 hero-img" alt="Cachorro recebendo carinho durante o cuidado">
+            <div class="carousel-caption"><h2>Banho e tosa</h2><p>Bem-estar, higiene e muito carinho.</p></div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1400&q=80"
+              class="d-block w-100 hero-img" alt="Cachorro pequeno sentado em ambiente claro">
+            <div class="carousel-caption"><h2>Um mundo de cuidado</h2><p>Produtos para acompanhar a rotina do seu melhor amigo.</p></div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#petCarousel" data-bs-slide="prev" aria-label="Imagem anterior">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#petCarousel" data-bs-slide="next" aria-label="Próxima imagem">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="welcome text-center py-4">
+        <p class="eyebrow mb-1">Bem-vindo ao Mundo Pet</p>
+        <h2>O cuidado que seu pet merece</h2>
+        <p class="mx-auto">Aqui você encontra produtos, banho e tosa em um só lugar. Escolha o serviço e faça seu agendamento.</p>
+        <a class="btn btn-pet" href="#agendamento">Agendar agora</a>
+        <p id="saudacao" class="small mt-3 mb-0" aria-live="polite"></p>
+      </div>
+    </section>
 
-        <section id="acessorios">
-            <h2>1. Acessórios</h2>
-            <article>
-                <h3>Roupa confortável para cães</h3>
-                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=500" alt="Cachorro usando acessório de passeio">
-                <p>Roupa leve e confortável para proteger o pet em dias frios.</p>
-                <p><strong>Valor: R$ 49,90</strong></p>
-            </article>
-            <article>
-                <h3>Brinquedo de corda</h3>
-                <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=500" alt="Cão brincando">
-                <p>Brinquedo resistente para estimular a atividade e a diversão do cão.</p>
-                <p><strong>Valor: R$ 24,90</strong></p>
-            </article>
-        </section>
+    <!-- Produtos: exemplos ilustrativos para apresentação do catálogo -->
+    <section id="produtos" class="section-soft py-5">
+      <div class="container">
+        <div class="section-heading text-center mb-4">
+          <p class="eyebrow">Para o dia a dia</p><h2>Produtos para seu pet</h2>
+          <p>Algumas opções de acessórios, alimentação e higiene.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4"><article class="card product-card h-100">
+            <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Pote de ração para animais">
+            <div class="card-body"><h3 class="h5">Ração para cães</h3><p>Opção de alimento para a rotina do seu cachorro.</p><p class="price">A partir de R$ 59,90</p></div>
+          </article></div>
+          <div class="col-md-4"><article class="card product-card h-100">
+            <img src="https://images.unsplash.com/photo-1601758123927-196d3b4f6a3b?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Brinquedo para cachorro">
+            <div class="card-body"><h3 class="h5">Brinquedos</h3><p>Acessórios para deixar a brincadeira mais divertida.</p><p class="price">A partir de R$ 19,90</p></div>
+          </article></div>
+          <div class="col-md-4"><article class="card product-card h-100">
+            <img src="https://images.unsplash.com/photo-1605210054814-6f3d8f8c8b5b?auto=format&fit=crop&w=700&q=80" class="card-img-top" alt="Produtos de higiene para animais">
+            <div class="card-body"><h3 class="h5">Higiene e cuidados</h3><p>Itens para manter seu pet limpo e confortável.</p><p class="price">A partir de R$ 14,90</p></div>
+          </article></div>
+        </div>
+        <p class="small text-muted text-center mt-3">* Produtos e preços apresentados como exemplos ilustrativos.</p>
+      </div>
+    </section>
 
-        <section id="racoes">
-            <h2>2. Rações não perecíveis</h2>
-            <article>
-                <h3>Ração para cães adultos</h3>
-                <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=500" alt="Cachorro próximo de sua alimentação">
-                <p>Alimento seco completo para cães adultos. Embalagem de 1 kg.</p>
-                <p><strong>Valor: R$ 32,90</strong></p>
-            </article>
-            <article>
-                <h3>Ração para gatos adultos</h3>
-                <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500" alt="Gato doméstico">
-                <p>Alimento seco para gatos adultos, com nutrientes para a rotina diária. Embalagem de 1 kg.</p>
-                <p><strong>Valor: R$ 36,90</strong></p>
-            </article>
-        </section>
+    <!-- Serviços oferecidos -->
+    <section id="servicos" class="container py-5">
+      <div class="section-heading text-center mb-4"><p class="eyebrow">Nossos serviços</p><h2>Banho e tosa</h2><p>Escolha o cuidado ideal para seu companheiro.</p></div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5"><div class="service-box h-100"><div class="service-icon" aria-hidden="true">🛁</div><h3>Banho</h3><p>Higiene e cuidado para deixar seu pet limpinho e confortável.</p></div></div>
+        <div class="col-md-5"><div class="service-box h-100"><div class="service-icon" aria-hidden="true">✂️</div><h3>Tosa</h3><p>Cuidados com a pelagem, respeitando as características do animal.</p></div></div>
+      </div>
+    </section>
 
-        <section id="higiene">
-            <h2>3. Produtos de higiene e limpeza</h2>
-            <article>
-                <h3>Tapete higiênico</h3>
-                <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=500" alt="Cão em ambiente doméstico limpo">
-                <p>Tapete absorvente para auxiliar na higiene do ambiente. Pacote com 7 unidades.</p>
-                <p><strong>Valor: R$ 29,90</strong></p>
-            </article>
-            <article>
-                <h3>Lenços umedecidos para pets</h3>
-                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="Dois cães em momento de cuidado">
-                <p>Lenços para limpeza das patas e do pelo entre os banhos. Pacote com 50 unidades.</p>
-                <p><strong>Valor: R$ 19,90</strong></p>
-            </article>
-        </section>
+    <!-- Formulário de cadastro e agendamento -->
+    <section id="agendamento" class="section-soft py-5">
+      <div class="container">
+        <div class="section-heading text-center mb-4"><p class="eyebrow">Vamos marcar?</p><h2>Cadastro e agendamento</h2><p>Preencha os dados do responsável, do pet e escolha como será o atendimento.</p></div>
+        <form id="bookingForm" class="booking-form mx-auto needs-validation" novalidate>
+          <h3 class="h5 form-title">Dados do responsável</h3>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="nome" class="form-label">Nome completo *</label><input class="form-control" id="nome" name="nome" type="text" placeholder="Seu nome completo" autocomplete="name" required><div class="invalid-feedback">Informe seu nome.</div></div>
+            <div class="col-md-6"><label for="cpf" class="form-label">CPF *</label><input class="form-control" id="cpf" name="cpf" type="text" inputmode="numeric" placeholder="000.000.000-00" maxlength="14" required><div class="invalid-feedback">Informe o CPF.</div></div>
+            <div class="col-md-6"><label for="email" class="form-label">E-mail *</label><input class="form-control" id="email" name="email" type="email" placeholder="voce@email.com" autocomplete="email" required><div class="invalid-feedback">Informe um e-mail válido.</div></div>
+            <div class="col-md-6"><label for="telefone" class="form-label">Telefone *</label><input class="form-control" id="telefone" name="telefone" type="tel" placeholder="(11) 99999-9999" autocomplete="tel" required><div class="invalid-feedback">Informe seu telefone.</div></div>
+            <div class="col-md-8"><label for="endereco" class="form-label">Endereço *</label><input class="form-control" id="endereco" name="endereco" type="text" placeholder="Rua, número e complemento" autocomplete="street-address" required><div class="invalid-feedback">Informe seu endereço.</div></div>
+            <div class="col-md-4"><label for="sexo" class="form-label">Sexo (opcional)</label><select class="form-select" id="sexo" name="sexo"><option value="">Prefiro não informar</option><option>Feminino</option><option>Masculino</option><option>Outro</option></select></div>
+          </div>
+          <hr>
+          <h3 class="h5 form-title">Dados do pet</h3>
+          <div class="row g-3">
+            <div class="col-md-4"><label for="pet" class="form-label">Nome do pet *</label><input class="form-control" id="pet" name="pet" type="text" placeholder="Nome do seu pet" required><div class="invalid-feedback">Informe o nome do pet.</div></div>
+            <div class="col-md-4"><label for="especie" class="form-label">Espécie *</label><select class="form-select" id="especie" name="especie" required><option value="">Selecione</option><option>Cachorro</option><option>Gato</option><option>Outro</option></select><div class="invalid-feedback">Selecione a espécie.</div></div>
+            <div class="col-md-4"><label for="raca" class="form-label">Raça</label><input class="form-control" id="raca" name="raca" type="text" placeholder="Ex.: Shih-tzu"></div>
+            <div class="col-md-4"><label for="idade" class="form-label">Idade (anos) *</label><input class="form-control" id="idade" name="idade" type="number" min="0" max="40" step="1" placeholder="Ex.: 3" required><div class="invalid-feedback">Informe a idade.</div></div>
+            <div class="col-md-8"><span class="form-label d-block">Sexo do pet</span><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="sexoPet" id="petMacho" value="Macho" checked><label class="form-check-label" for="petMacho">Macho</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="sexoPet" id="petFemea" value="Fêmea"><label class="form-check-label" for="petFemea">Fêmea</label></div></div>
+          </div>
+          <hr>
+          <h3 class="h5 form-title">Serviço e agendamento</h3>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="servico" class="form-label">Serviço desejado *</label><select class="form-select" id="servico" name="servico" required><option value="">Selecione</option><option>Banho</option><option>Tosa</option><option>Banho e tosa</option></select><div class="invalid-feedback">Escolha um serviço.</div></div>
+            <div class="col-md-6"><label for="modalidade" class="form-label">Como será a entrega? *</label><select class="form-select" id="modalidade" name="modalidade" required><option value="">Selecione</option><option value="Tele-busca">Tele-busca (buscar o pet no endereço)</option><option value="Entrega no local">Entrega do pet no local</option></select><div class="invalid-feedback">Escolha a modalidade.</div></div>
+            <div class="col-md-6"><label for="data" class="form-label">Data desejada *</label><input class="form-control" id="data" name="data" type="date" required><div class="invalid-feedback">Escolha uma data válida.</div></div>
+            <div class="col-md-6"><label for="horario" class="form-label">Horário desejado *</label><input class="form-control" id="horario" name="horario" type="time" min="08:00" max="18:00" required><div class="form-text">Atendimento sugerido entre 08h e 18h.</div><div class="invalid-feedback">Escolha um horário entre 08h e 18h.</div></div>
+            <div class="col-12"><label for="observacoes" class="form-label">Observações</label><textarea class="form-control" id="observacoes" name="observacoes" rows="3" placeholder="Conte se o pet tem alguma necessidade especial (opcional)"></textarea></div>
+            <div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" id="autorizacao" required><label class="form-check-label" for="autorizacao">Confirmo que os dados informados estão corretos. *</label><div class="invalid-feedback">É necessário confirmar os dados.</div></div>
+            <div class="col-12"><button class="btn btn-pet btn-lg w-100" type="submit">Enviar agendamento</button></div>
+          </div>
+          <div id="resultado" class="alert alert-success mt-3 d-none" role="status" aria-live="polite"></div>
+          <p class="small text-muted mt-3 mb-0">Este formulário é demonstrativo e não envia dados para um servidor. O envio exibe uma confirmação na própria página.</p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-        <section id="servicos">
-            <h2>Serviços</h2>
-            <article>
-                <h3>Banho e tosa sem tele-busca</h3>
-                <p>Banho, secagem, escovação e tosa higiênica. O tutor leva e busca o animal no petshop.</p>
-                <p><strong>Valor: a partir de R$ 65,00</strong></p>
-                <p><strong>Tele-busca: não incluída.</strong></p>
-            </article>
-            <article>
-                <h3>Banho e tosa com tele-busca</h3>
-                <p>Banho, secagem, escovação e tosa higiênica, com transporte de ida e volta do pet.</p>
-                <p><strong>Valor: a partir de R$ 85,00</strong></p>
-                <p><strong>Tele-busca: incluída, mediante agendamento e disponibilidade.</strong></p>
-            </article>
-            <p><em>Observação: os valores apresentados são ilustrativos e podem variar conforme o porte e as condições do animal.</em></p>
-        </section>
-    </main>
-
-    <footer id="contato">
-        <hr>
-        <h2>Fale com o Mundo Pet</h2>
-        <p>Endereço fictício: Rua dos Animais, 100 – Centro</p>
-        <p>Telefone: (11) 4000-1234 | E-mail: contato@mundopet.example</p>
-        <p>Atendimento: segunda a sábado, das 9h às 18h.</p>
-        <nav aria-label="Links do rodapé">
-            <a href="#inicio">Voltar ao início</a> |
-            <a href="#acessorios">Acessórios</a> |
-            <a href="#servicos">Serviços</a>
-        </nav>
-        <p>Projeto acadêmico fictício desenvolvido para a disciplina Fundamentos de Sistemas Web.</p>
-        <p>Autoria: Rayane Luciana de Sousa Ribeiro</p>
-        <p>&copy; 2026 Mundo Pet. Todos os direitos reservados.</p>
-    </footer>
+  <footer id="contato" class="footer py-4">
+    <div class="container text-center">
+      <h2 class="h4">Mundo Pet 🐾</h2>
+      <p class="mb-1">Cuidado e carinho para seu melhor amigo.</p>
+      <p class="mb-1">Contato: (11) 00000-0000 | contato@mundopet.com.br</p>
+      <p class="small mb-0">© <span id="ano"></span> Mundo Pet. Projeto acadêmico – Fundamentos de Sistemas Web.</p>
+      <p class="small mt-2"><a href="ajuda.html">Ajuda e funcionalidades do site</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

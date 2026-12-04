@@ -1,37 +1,23 @@
-# Mundo Pet — Fase 1 | Fundamentos de Sistemas Web
+# Mundo Pet – Fase 2
 
-Projeto acadêmico de uma plataforma web fictícia para um petshop.
+Projeto acadêmico da disciplina Fundamentos de Sistemas Web (PUCRS Online).
 
-## Conteúdo
-- `index.html`: página principal com cabeçalho, menu, três categorias de produtos, serviços e rodapé.
-- `ajuda.txt`: guia de navegação e descrição do conteúdo.
-- `README.md`: instruções de uso e publicação.
+## Arquivos
+- `index.html`: página principal, catálogo, serviços e formulário.
+- `css/style.css`: personalização visual e adaptação para telas menores.
+- `js/script.js`: saudação por horário, ano automático, data mínima, máscara de CPF e validação do agendamento.
+- `ajuda.html`: instruções de uso e funcionalidades.
 
-## Requisitos atendidos
-- HTML sem CSS, Bootstrap ou JavaScript.
-- Três categorias de produtos, com dois produtos em cada.
-- Cada produto apresenta imagem, descrição e valor.
-- Serviços de banho e tosa com e sem tele-busca, com descrição e preço.
-- Cabeçalho, navegação e rodapé com informações de contato e autoria.
+## Como executar
+Abra o arquivo `index.html` em um navegador. O Bootstrap é carregado por CDN, portanto é necessário estar conectado à internet para carregar seus estilos e componentes.
 
-## Como visualizar
-1. Baixe ou clone este repositório.
-2. Abra o arquivo `index.html` em um navegador.
-3. É necessário estar conectado à internet para carregar as imagens externas.
+## Publicar no GitHub Pages
+1. Acesse o repositório `mundo-pet` no GitHub.
+2. Envie todos os arquivos e pastas deste projeto, mantendo a estrutura.
+3. No repositório, abra **Settings > Pages**.
+4. Em **Build and deployment**, selecione **Deploy from a branch**.
+5. Escolha a branch `main` e a pasta `/ (root)`, depois salve.
+6. Aguarde a publicação e teste o endereço do GitHub Pages.
 
-## Publicação no GitHub Pages
-1. Crie um repositório público chamado `mundo-pet`.
-2. Envie `index.html`, `ajuda.txt` e `README.md` para a raiz do repositório.
-3. No GitHub, abra **Settings > Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`, depois salve.
-6. Aguarde a publicação e copie o endereço exibido pelo GitHub Pages.
-
-## Personalização antes da entrega
-- Substitua `Rayane Luciana de Sousa Ribeiro` pelo nome do estudante no rodapé.
-- Confirme se os preços fictícios e os dados de contato estão identificados como ilustrativos.
-- Teste os links e confira se as imagens carregam.
-- Insira no template da faculdade os links reais do repositório e do GitHub Pages.
-
-## Observação acadêmica
-O projeto é uma base de estudo. O estudante deve revisar o HTML, compreender as tags utilizadas e personalizar o conteúdo de acordo com as orientações do professor.
+## Observações
+Os produtos e preços são exemplos ilustrativos. O formulário valida os campos e mostra uma confirmação na tela, mas não transmite nem armazena os dados. Para receber agendamentos reais, será necessário conectar um serviço de formulário ou backend.
